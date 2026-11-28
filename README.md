@@ -3,6 +3,11 @@
 A game-wide texture remaster for **Metaphor: ReFantazio** (PC, Steam) that keeps the original art style. It is a
 Reloaded-II mod built on Metaphor Essentials.
 
+https://github.com/user-attachments/assets/5aed8b2c-c44c-4f56-997b-25c0427044e6
+
+*In-game at 3440x1440, same save and same camera with the mod off and on, then zoomed in. The last two shots are
+texture close-ups.*
+
 - **Sharper textures everywhere.** Every low-resolution colour texture (environments, characters, enemies,
   weapons, items, vehicles) is upscaled 2x with an anime-tuned AI model. Large environment and vehicle atlases go to
   4096 px. A back-projection step keeps colours and shapes faithful: shrinking the new texture back down gives the
