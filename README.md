@@ -8,6 +8,8 @@ https://github.com/user-attachments/assets/5aed8b2c-c44c-4f56-997b-25c0427044e6
 *In-game at 3440x1440, same save and same camera with the mod off and on, then zoomed in. The last two shots are
 texture close-ups.*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/oxenar7)
+
 - **Sharper textures everywhere.** Every low-resolution colour texture (environments, characters, enemies,
   weapons, items, vehicles) is upscaled 2x with an anime-tuned AI model. Large environment and vehicle atlases go to
   4096 px. A back-projection step keeps colours and shapes faithful: shrinking the new texture back down gives the
@@ -104,6 +106,11 @@ changes nothing in the game folder. To uninstall, delete the mod in Reloaded-II.
 - **DeathChaos**: Metaphor Essentials. **Sewer56**: Reloaded-II and CRI FileSystem V2 Hook.
 - **Microsoft**: [DirectXTex](https://github.com/microsoft/DirectXTex) texconv, used to build the textures.
 - **ATLUS / SEGA**: Metaphor: ReFantazio and all of its original art.
+
+## Support
+
+The mod is free and will stay free. If you enjoy it and want to support the work, you can buy me a coffee on
+[Ko-fi](https://ko-fi.com/oxenar7). It is entirely optional: there are no paid versions, perks or early access.
 
 ## License
 
